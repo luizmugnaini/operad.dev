@@ -3,6 +3,9 @@
 title = "Links"
 description = "Tiny list of inspiring and useful references."
 path = "links"
+
+[extra]
+math = true
 +++
 
 Remember when personal websites had lists of selected links that you could use to navigate the web
@@ -34,6 +37,9 @@ prolific individuals, whose works touch diverse areas that won't be explicitly m
   theory.
 - [Peter Scholze](https://people.mpim-bonn.mpg.de/scholze/index.html) --- number
   theory, algebraic geometry, and algebraic topology.
+- [Dustin Clausen](https://www.ihes.fr/~dustin/) --- algebraic $K$-theory, number theory, analytic
+  geometry, functional analysis, and homotopy theory.
+  theory.
 - [Brian Conrad](https://virtualmath1.stanford.edu/~conrad/) --- number theory,
   arithmetic geometry, and algebraic geometry.
 - [Peter Haine](https://peterjhaine.github.io/) --- homotopy theory and algebraic geometry.
@@ -105,6 +111,7 @@ Here are some invaluable mathematics resources:
 - [1-Lab](https://1lab.dev/) --- accessible introduction to structuralist mathematics, formalised in
   the setting of homotopy type theory.
 - [Homotopy Type Theory: Univalent foundations of Mathematics](https://homotopytypetheory.org/).
+- [$M \times \Phi$ - Annals of Mathematics and Philosophy](https://www.mxphi.com/).
 
 ### Blog Posts
 
